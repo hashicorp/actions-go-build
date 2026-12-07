@@ -10,6 +10,8 @@ Instead, edit the files in dev/changes/, then run 'make docs' to update this fil
 
 ### Security
 
+- Upgraded `golang.org/x/net` from v0.54.0 to v0.57.0 to address GO-2026-5026,
+  along with its required `golang.org/x` dependencies.
 - Upgraded transitive dependencies to remediate SECVULN-50203 through SECVULN-50209
   ([#114](https://github.com/hashicorp/actions-go-build/pull/114)):
   - `golang.org/x/crypto` v0.37.0 -> v0.52.0
